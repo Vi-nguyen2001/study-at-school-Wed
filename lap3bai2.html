@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bai2_lap3</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body{
+        margin: 0 auto;
+      }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 4px;
+        
+      }
+      .anhdaidien {
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid red;
+      }
+      .butt {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+      }
+      button {
+        padding: 10px 40px;
+        background-color: pink;
+        border: none;
+        border-radius: 10px;
+      }
+      .row {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid green;
+        border-radius: 8px;
+        
+      }
+      .row img {
+        width: 100%;
+        height: auto;
+        border-start-end-radius: 8px;
+        border-start-start-radius: 8px;
+      }
+
+      .anhdaidien img {
+        max-width: 25%;
+      }
+      span {
+        padding: 0 10px;
+      }
+      .row span {
+        flex-grow: 1; /* Thẻ p sẽ tự dãn ra để chiếm hết không gian trống còn lại */
+        margin: 10px 0;
+      }
+
+      @media screen and (max-width: 800px) {
+        .row{
+            flex-basis: 50%;
+            max-width: 50%;
+        
+        }
+      }
+      @media screen and (max-width: 480px) {
+        .container {
+          display: flex;
+          flex-wrap: wrap;
+          
+        }
+
+        .row {
+          flex-basis: 100%;
+          max-width: 100%;
+          padding-bottom: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <img src="image/anh-dep-thien-nhien-2-1024x640.jpg" alt="" />
+        <span>
+          Nature is an important and integral part of mankind. It is one of the
+          greatest blessings for human life; however, nowadays humans fail to
+          recognize it as one.
+        </span>
+        <div class="anhdaidien">
+          <img src="image/daidien.jpg" alt="" />
+          <div>
+            <p>Tinattt</p>
+            <p>Fashion model</p>
+          </div>
+        </div>
+        <div class="butt">
+          <button>Live</button>
+          <p>4,2k watching</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <img src="image/anh-dep-thien-nhien-2-1024x640.jpg" alt="" />
+        <span>Nature is an important and integral part of mankind.</span>
+        <div class="anhdaidien">
+          <img src="image/daidien.jpg" alt="" />
+          <div>
+            <p>Tinattt</p>
+            <p>Fashion model</p>
+          </div>
+        </div>
+        <div class="butt">
+          <button>Live</button>
+          <p>4,2k watching</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <img src="image/anh-dep-thien-nhien-2-1024x640.jpg" alt="" />
+        <span>
+          Nature is an important and integral part of mankind. It is one of the
+          greatest blessings for human life
+        </span>
+        <div class="anhdaidien">
+          <img src="image/daidien.jpg" alt="" />
+          <div>
+            <p>Tinattt</p>
+            <p>Fashion model</p>
+          </div>
+        </div>
+        <div class="butt">
+          <button>Live</button>
+          <p>4,2k watching</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <img src="image/anh-dep-thien-nhien-2-1024x640.jpg" alt="" />
+        <span>
+          Nature is an important and integral part of mankind. It is one of the
+          greatest blessings for human life; however, nowadays humans fail to
+          recognize it as one.
+        </span>
+        <div class="anhdaidien">
+          <img src="image/daidien.jpg" alt="" />
+          <div>
+            <p>Tinattt</p>
+            <p>Fashion model</p>
+          </div>
+        </div>
+        <div class="butt">
+          <button>Live</button>
+          <p>4,2k watching</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

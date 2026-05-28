@@ -1,0 +1,116 @@
+
+        body {
+            background: #fde89d;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .section-title {
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #7a5c2e;
+            margin-bottom: 30px;
+        }
+
+        .story-card {
+            border-radius: 16px;
+            overflow: hidden;
+            background: #fff3cd;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            height: 100%;
+        }
+
+        .story-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .story-card .card-body h5 {
+            color: #ff6b00;
+            font-weight: 700;
+        }
+
+        .commit-card {
+            border-radius: 16px;
+            background: #fff3cd;
+            padding: 16px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .commit-card img {
+            width: 60px;
+            margin-bottom: 10px;
+        }
+
+        .cta-box {
+            background: linear-gradient(180deg, #ff9a2f, #ff6b00);
+            border-radius: 20px;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        
+
+        /* HEADER giống trang giỏ hàng */
+        .navbar-custom {
+            background: #ffffff;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            color: #ff6b00;
+        }
+
+        .nav-link {
+            color: #5a3b14 !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: #ff6b00 !important;
+        }
+
+        .btn-orange {
+            background: #ff8a1e;
+            color: white;
+            border-radius: 12px;
+            border: none;
+        }
+
+        .btn-orange:hover {
+            background: #ff6b00;
+        }
+
+        .cart-btn {
+            background: #ff8a1e;
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .story-card .card-body {
+            padding: 18px 20px;
+            /* tạo khoảng cách với mép trái + ảnh phía trên */
+        }
+
+        .story-card h5 {
+            margin-top: 8px;
+            /* cách ảnh phía trên */
+            margin-bottom: 8px;
+            /* cách đoạn mô tả phía dưới */
+        }
+
+        .text-warning {
+            color: #ff6b00 !important;
+        }
+    

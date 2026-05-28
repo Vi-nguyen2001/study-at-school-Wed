@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 2 - Mobile First</title>
+    <style>
+      .header {
+        background-color: #4caf50;
+        padding: 20px 0;
+        color: white;
+        text-align: center;
+      }
+
+      .main-content {
+        background-color: #ff9800;
+        text-align: center;
+        color: white;
+        height: auto;
+        margin: 10px 20px;
+        padding: 10px 0;
+      }
+
+      .footer {
+        background-color: #da952d;
+        padding: 20px 0;
+        text-align: center;
+        color: white;
+        height: auto;
+      }
+
+      .item:hover {
+        background-color: #4caf50;
+      }
+      @media screen and (min-width: 768px) {
+        .header {
+          text-align: left;
+          padding-left: 10px;
+        }
+        .main-content {
+          padding: 10px 0;
+          text-align: center;
+          margin: 20px 200px;
+        }
+        .footer {
+          text-align: left;
+          padding-left: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <h1>My First Webpage</h1>
+    </header>
+
+    <main class="main-content">
+      <section class="info-group">
+        <div class="item">
+          <h2>What?</h2>
+          <p>Used to ask about the reason for something</p>
+        </div>
+
+        <div class="item">
+          <h2>Where?</h2>
+          <p>
+            Used when referring to a particular stage in a process or activity
+          </p>
+        </div>
+
+        <div class="item">
+          <h2>How?</h2>
+          <p>Used to ask about someone's physical or emotional state</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Resize the browser window to see how the content respond to the
+        resizing.
+      </p>
+    </footer>
+  </body>
+</html>

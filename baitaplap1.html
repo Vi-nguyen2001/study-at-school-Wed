@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .body-main {
+        padding: 0 25px;
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .logo img {
+        max-width: 300px;
+        height: auto;
+      }
+
+      .banner {
+        display: none;
+      }
+
+      #menu-main {
+        background-color: black;
+        overflow: hidden; /*dùng khi có float: left*/
+      }
+      #menu-main ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+      }
+
+      #menu-main ul li a {
+        display: block;
+        color: white;
+        text-align: center;
+        text-decoration: none;
+        padding: 10px;
+      }
+
+      .sidebar {
+        display: none;
+        border: 1px solid black;
+        margin: 10px 0 10px 10px;
+        padding: 10px;
+      }
+
+      #menu-main ul li a:hover {
+        background-color: red;
+      }
+      .content {
+        display: flex;
+      }
+
+      footer {
+        text-align: center;
+        background-color: aquamarine;
+        border: 2px solid black;
+        padding: 10px;
+      }
+      .noidung {
+        border: 1px solid black;
+        margin: 10px 0;
+        padding: 10px;
+      }
+
+      @media screen and (min-width: 600px) {
+        .header-container {
+          justify-content: center;
+        }
+
+        .banner {
+          display: block;
+        }
+
+        .banner img {
+          max-width: 100%;
+          height: auto;
+        }
+
+        #menu-main ul li {
+          float: left; /*đi với overflow: hidden */
+          /* display: inline-block;  dùng khi nào mà menu nằm ở giữa màn hình */
+        }
+        .sidebar {
+          display: block;
+        }
+        #menu-main ul li a{
+            padding: 20px;
+        }
+        footer {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body class="body-main">
+    <header class="header-container">
+      <div class="logo">
+        <img src="image/logo.png" alt="" />
+      </div>
+      <div class="banner">
+        <img src="image/hdt_banner_img.png" alt="" />
+      </div>
+    </header>
+    <nav id="menu-main">
+      <ul>
+        <li><a href="">Danh mục sản phẩm</a></li>
+        <li><a href="">Sản phẩm đã xem</a></li>
+        <li><a href="">Sách mới</a></li>
+        <li><a href="">Sách bán chạy</a></li>
+        <li><a href="">Tất cả sản phẩm</a></li>
+        <li><a href="">Gợi ý quà tặng</a></li>
+        <li><a href="">Hình thức thanh toán</a></li>
+      </ul>
+    </nav>
+    <main>
+      <div class="content">
+        <div class="noidung">
+          <h2>NỘI DUNG SÁCH:</h2>
+          <p>
+            Đại Việt sử ký toàn thư là bộ quốc sử danh tiếng, một di sản quý báu
+            của dân tộc Việt Nam nghìn năm văn hiến. Đây là bộ sử cái có giá trị
+            về nhiều mặt, gắn liền với tên tuổi của các nhà sử học nổi tiếng như
+            Lê Văn Hưu, Phan Phu Tiên, Ngô Sĩ Liên, Phạm Công Trứ, Lê Hy… Vì
+            vậy, việc phát hiện ra bản in xưa nhất của bộ Đại Việt sử ký toàn
+            thư này, là bản Nội các quan bản năm Chính Hòa thứ 18 (năm 1697),
+            mang ý nghĩa đặc biệt. Nhờ đó, bản dịch quốc ngữ Đại Việt sử ký toàn
+            thư theo bản Nội các quan bản đã lần lượt ra mắt bạn đọc từ những
+            năm 1980 và được tái bản trọn bộ bốn tập lần đầu tiên vào năm 1998.
+            Năm 2010, nhân Đại lễ kỷ niệm 1.000 năm Thăng Long - Hà Nội, Công ty
+            Đông A cùng với Nhà xuất bản Khoa học Xã hội đã cho ra mắt ấn bản
+            một tập khổ lớn Đại Việt sử ký toàn thư dựa theo bản in bốn tập năm
+            1998 với một số thông tin chú thích về địa danh được chỉnh lý theo
+            các đơn vị hành chính mới. Ngay từ khi ra đời, cuốn sách đã nhận
+            được sự yêu quý của đông đảo bạn đọc và giành được Giải vàng Sách
+            đẹp năm 2011. Đến nay, sau một khoảng thời gian, nhằm đáp ứng nhu
+            cầu của bạn đọc yêu văn chương sử sách, cùng với Nhà xuất bản Văn
+            học, chúng tôi tái bản ấn phẩm. Bộ sách gồm 2 quyển, đóng hộp: –
+            Quyển I bao gồm toàn bộ phần bản dịch quốc ngữ. – Quyển II bao gồm
+            toàn văn phần chữ Hán được sao chụp từ bản khắc năm Chính Hòa thứ 18
+            (1697). Lần này, ngoài việc tiếp tục chỉnh lý chú thích về địa danh,
+            chúng tôi đã tiến hành đối chiếu và rà soát toàn bộ phần Bản tra cứu
+            để đảm bảo được đầy đủ và chính xác hơn. Ngoài ra, nhằm nâng cao giá
+            trị mỹ thuật của ấn phẩm, sách được in 2 màu trên giấy GV76-BB định
+            lượng 100 gsm, bìa cứng, có hộp. Mong rằng một lần nữa lịch sử nước
+            nhà lại được lan tỏa sâu rộng trong lòng người dân Việt.
+          </p>
+        </div>
+        <div class="sidebar">
+          <img
+            src="image/dai_viet_su_ki_da_hoac_63427f3306384792ae11c1fac63bb24d_compact.jpg"
+            alt=""
+          />
+          <img
+            src="image/1_666b6c91fd514db495dfceec080ee904_compact.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>NGUYỄN VĂN VĨ - PH63869 - SP26_WEB106</p>
+    </footer>
+  </body>
+</html>

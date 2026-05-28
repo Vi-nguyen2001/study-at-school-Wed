@@ -1,0 +1,210 @@
+/* --- 1. SETTING CHUNG --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-orange: #f29235;
+    --bg-yellow: #fde89d;
+    --text-brown: #5d3412;
+}
+
+body {
+    background-color: var(--bg-yellow);
+}
+
+
+.logo-text {
+    font-weight: 700;
+    color: #ff6b00;
+}
+
+.nav-link {
+    color: #5a3b14 !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ff6b00 !important;
+}
+
+.btn-orange {
+    background: #ff8a1e;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.btn-orange:hover {
+    background: #ff6b00;
+    color: white;
+}
+
+.cart-btn {
+    background: #ff8a1e;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+.checkout-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--text-brown);
+}
+
+/* Bố cục chính dùng Grid */
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Chia 2 cột chính */
+    gap: 30px;
+}
+
+.delivery-info, .order-summary {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* --- 4. CÁC THÀNH PHẦN TRONG FORM --- */
+.delivery-info h3, .order-summary h3 {
+    margin-bottom: 20px;
+    color: var(--text-brown);
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.btn-confirm {
+    width: 100%;
+    background-color: var(--primary-orange);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-confirm:hover {
+    background-color: #e37f21;
+}
+
+/* --- 5. TỔNG KẾT ĐƠN HÀNG --- */
+.order-item, .price-row, .total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.free-shipping {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.total-price {
+    color: var(--primary-orange);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.note-box {
+    border: 1px solid #28a745;
+    color: #dc3545;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+
+
+
+
+
+
+@media (max-width: 860px) {
+    .checkout-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+  
+    
+    
+}
+
+@media (max-width: 480px) {
+    .checkout-container {
+        padding: 10px; 
+        margin-top: 20px;
+    }
+
+    .delivery-info, .order-summary {
+        padding: 15px; 
+        border-radius: 8px;
+    }
+
+    .title {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .btn-confirm {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .total-price {
+        font-size: 20px;
+    }
+
+    
+    .order-item, .price-row, .total-row {
+        font-size: 14px;
+    }
+
+    
+    
+}

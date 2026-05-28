@@ -1,0 +1,209 @@
+ body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+.navbar-brand img{
+    height:50px;
+}
+.carousel-item img {
+  height: 400px;        
+  object-fit: cover;  
+  filter: brightness(0.8) contrast(1.1);  
+  border-radius: 10px;
+}
+/* ===== K3 SECTION ===== */
+.k3-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  
+}
+
+
+.k3-icon {
+  min-width: 56px;
+  height: 56px;
+  background: #0d6efd;
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.k3-card .card-text {
+  color: #6c757d;
+  font-size: 14.5px;
+  margin-bottom: 0;
+}
+.price{
+    color: blue;
+    font-weight: 700;
+}
+.price_span{
+    text-decoration: line-through;
+}
+
+.card img {
+  max-height: 80px;
+  object-fit: contain;
+}
+
+.k3, .k4, .k5, .k6 {
+  padding: 60px 0;
+}
+.k5{
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+.k6{
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+.k5 .btn_claim {
+  margin-top: 24px;
+  font-weight: 600;
+  border: 0;
+  border-radius: 16px;
+}
+.deal-title {
+  font-size: 40px;
+  font-weight: 900;
+}
+.flash-deal-btn {
+  background-color: #fff;
+  color:black;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+/* hover cho đẹp */
+.flash-deal-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+  transition: 0.2s ease;
+  color: #fff;
+}
+.email-input {
+  width: 280px;   /* hoặc 300px */
+  max-width: 100%;
+}
+.social-icons i {
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+.social-icons i:hover {
+  color: #0d6efd; /* xanh bootstrap */
+}
+.address, .call {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.address i, .call i {
+  color: #0d6efd;
+  font-size: 18px;
+}
+.fright {
+  display: flex;
+  gap: 12px;
+}
+
+.fright i {
+  font-size: 28px;
+  color: #6c757d;
+}
+.footer_end{
+    display: flex;
+}
+
+.k7{
+    margin-bottom: 10px;
+}
+.ic_email {
+  color: white;
+  font-size: 40px;
+  padding: 15px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.k4 .card{
+  width: 100%;
+}
+.col-12{
+  padding-left: 20px;
+}
+
+.fleft{
+  padding-left: 20px;
+}
+.fright{
+  padding-right: 20px;
+}
+
+/* Hiệu ứng cho các link menu trong Header */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #0d6efd !important; /* Đổi sang xanh Bootstrap khi di chuột */
+}
+
+/* Tạo đường gạch chân chạy từ giữa ra khi hover */
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #0d6efd;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 80%; }
+
+
+.k3-card {
+    transition: all 0.3s ease-in-out; 
+    cursor: pointer;
+}
+
+.k3-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important; 
+    border: 1px solid rgba(13, 110, 253, 0.2); 
+}
+
+
+.k3-card:hover .k3-icon {
+    transform: scale(1.1) rotate(5deg);
+    transition: transform 0.3s ease;
+    background: #0056b3; 
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+
+.navbar-nav .nav-link:hover {
+    color: #0d6efd !important; 
+    text-decoration: none; 
+}

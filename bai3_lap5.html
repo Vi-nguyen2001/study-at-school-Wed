@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 5 - Bài 3 chuẩn đề</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #fff;
+      }
+
+      .header-content {
+        padding: 20px 15px;
+      }
+
+      h2 {
+        color: #f27123;
+        text-transform: uppercase;
+        font-size: 1.1rem;
+        margin: 0 0 10px 0;
+      }
+
+      p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: #333;
+      }
+
+      /* Map trải dài 100% không giới hạn */
+      .map-container {
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      .map-container iframe {
+        width: 100%;
+        aspect-ratio: 16 / 9; /* Giữ tỉ lệ chuẩn */
+        border: 0;
+        display: block;
+      }
+
+      /* Phần chân trang giống hệt đề bài */
+      .footer {
+        margin-top: 50px;
+        padding: 10px 15px;
+        border-top: 1px solid #000; /* Đường kẻ ngang đen */
+        display: flex;
+        justify-content: space-between;
+        font-weight: bold;
+        font-size: 0.85rem;
+      }
+
+      /* Responsive cho Tablet/Desktop */
+      @media (min-width: 768px) {
+        h2 {
+          font-size: 1.5rem;
+        }
+        .map-container iframe {
+          aspect-ratio: 21 / 9; /* Desktop thì Map dẹt hơn cho giống hình mẫu */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header-content">
+      <h2>Thiết kế web đáp ứng mọi thiết bị</h2>
+      <p>
+        Địa chỉ: FPT Polytechnic, Phố Trịnh Văn Bô, Xuân Phương, Nam Từ Liêm, Hà
+        Nội
+      </p>
+    </div>
+
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.8639311541336!2d105.7445984!3d21.0371011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313454b991d80fd5%3A0x683c661330e4618e!2zQ2FvIMSR4bqzbmcgRlBUIFBvbHl0ZWNobmlj!5e0!3m2!1svi!2s!4v1700000000000"
+        allowfullscreen=""
+        loading="lazy"
+      >
+      </iframe>
+      
+    </div>
+
+    <div class="footer">
+      <span>THIẾT KẾ WEB ĐÁP ỨNG MỌI THIẾT BỊ</span>
+      
+    </div>
+  </body>
+</html>

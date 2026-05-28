@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thực hành Video Responsive - FPT Poly</title>
+    <style>
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 700px;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        h2 { color: #1a73e8; margin-bottom: 20px; }
+        p { color: #555; font-size: 0.9em; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="video-container">
+        <h2>Demo Video Responsive</h2>
+        
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" media="(max-width: 480px)">
+            
+            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+            
+            Trình duyệt của bạn không hỗ trợ thẻ video HTML5.
+        </video>
+        
+       
+    </div>
+
+</body>
+</html>

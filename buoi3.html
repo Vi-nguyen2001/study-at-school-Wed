@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Flex</title>
+    <style>
+      .fl-container {
+        display: flex;
+        border: 2px solid red;
+        height: 200px;
+        width: 200px;
+        flex-wrap: wrap;
+      }
+      .Khoi {
+        border: 2px solid blue;
+        width: 100px;
+        margin: 5px;
+        padding: 10px;
+        font-size: 20px;
+        text-align: center;
+      }
+      .k1 {
+        flex: 1;
+        background-color: lightcoral;
+      }
+      .k2 {
+        flex: 2;
+        background-color: lightblue;
+      }
+      .k3 {
+        flex: 1;
+        background-color: lightgreen;
+      }
+      .k4{
+        flex: 1;
+        background-color: lightcyan;
+      }
+      .k5{
+        flex: 1;
+        background-color: lightpink;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="fl-container">
+      <div class="Khoi k1">Khối 1</div>
+      <div class="Khoi k2">Khối 2</div>
+      <div class="Khoi k3">Khối 3</div>
+      <div class="Khoi k4">Khối 4</div>
+      <div class="Khoi k5">Khối 5</div>
+    </div>
+  </body>
+</html>

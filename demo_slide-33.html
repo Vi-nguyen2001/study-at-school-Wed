@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>demo slide 33</title>
+    <style>
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+      }
+
+      .thumbnail {
+        width: 30%;
+        border: 1px solid gray;
+        padding: 10px;
+        margin-bottom: 10px;
+        display: flex;
+        flex-direction: column;
+      }
+      .img-main {
+        width: 100%;
+        flex-shrink: 0;
+      }
+      h3 {
+        font-weight: 500;
+        word-break: break-all;
+        flex: 1;
+      }
+      button {
+        background-color: #f2b705;
+        color: #ffffff;
+        border: none;
+        border-radius: 15px;
+        padding: 10px 35px;
+        width: 150px;
+        flex-shrink: 0;
+      }
+
+      @media screen and (max-width: 768px) {
+        .thumbnail {
+          width: calc(48% - 22px);
+        }
+      }
+      @media screen and (max-width: 480px) {
+        .thumbnail {
+            border: 2px solid red;
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="thumbnail">
+        <img
+          class="img-main"
+          src="image/dai_viet_su_ki_da_hoac_63427f3306384792ae11c1fac63bb24d_compact.jpg"
+          alt=""
+        />
+        <h3>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium
+          earum atque amet consectetur adipisicing elit
+        </h3>
+        <button>View detail</button>
+      </div>
+      <div class="thumbnail">
+        <img
+          class="img-main"
+          src="image/dai_viet_su_ki_da_hoac_63427f3306384792ae11c1fac63bb24d_compact.jpg"
+          alt=""
+        />
+        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+        <button>View detail</button>
+      </div>
+      <div class="thumbnail">
+        <img
+          class="img-main"
+          src="image/dai_viet_su_ki_da_hoac_63427f3306384792ae11c1fac63bb24d_compact.jpg"
+          alt=""
+        />
+        <h3>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium
+          earum atque amet consectetur adipisicing elit
+        </h3>
+        <button>View detail</button>
+      </div>
+    </div>
+  </body>
+</html>

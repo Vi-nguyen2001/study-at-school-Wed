@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Login</h1>
+    <div>
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required><br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+            <input type="submit" value="Login">
+        </form>
+
+        <div id="message" style="margin-top:20px; color: red;"></div>
+
+        <script src="jquery-4.0.0.min.js"></script>
+        <script>
+            $(document).ready(function(){
+                $("#loginForm").submit(function(event){
+                    event.preventDefault(); // Ngăn chặn gửi form mặc định
+
+                    let username = $("#username").val();
+                    let password = $("#password").val();
+
+                    if(username === "admin" && password === "password123"){
+                        $("#message").css("color", "green").text("Login successful!");
+                    } else {
+                        $("#message").css("color", "red").text("Invalid username or password.");
+                    }
+                });
+            });
+        </script>
+    </div>
+</body>
+</html>

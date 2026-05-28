@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        * {
+    box-sizing: border-box;
+}
+      body {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      header {
+        border: 2px solid red;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+      }
+      .menu {
+        display: flex;
+      }
+      .menu li {
+        list-style: none;
+      }
+      .menu li a {
+        text-decoration: none;
+        padding: 5px;
+      }
+
+      .logo img {
+        max-width: 400px;
+        height: auto;
+      }
+      .main-container {
+        display: flex;
+        border: 2px solid black;
+      }
+      .khoi {
+        border: 2px solid blue;
+        text-align: center;
+       
+      }
+      .k1 {
+        flex: 1;
+        background-color: aquamarine;
+      }
+      .k2 {
+        flex: 3;
+        background-color: aqua;
+      }
+      .k3 {
+        flex: 1;
+        background-color: rgb(234, 35, 171);
+      }
+      footer {
+        border: 2px solid orange;
+        padding: 20px;
+      }
+      @media screen and (max-width: 992px) {
+        .main-container {
+          display: flex;
+          flex-wrap: wrap;
+          padding: 10px; 
+          gap: 10px;
+        }
+
+        .k1 {
+          flex: 1; /* Tỉ lệ nhỏ */
+        }
+
+        .k2 {
+          flex: 3; /* Khối 2 dài nội dung, khối 1 sẽ dài theo nó */
+        }
+
+        .k3 {
+        flex: none; 
+        width: 100%; 
+        margin: auto;
+
+        }
+        .k3 img {
+          max-width: 100%;
+          height: auto;
+          display: block;
+          margin: 0 auto;
+        }
+      }
+      @media screen and (max-width: 600px) {
+        nav {
+          display: none;
+        }
+        .main-container {
+          display: flex; /*dùng để chia điều cho */
+          flex-direction: column;
+          gap: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="image/logo.png" alt="" />
+      </div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="">Trang chủ</a></li>
+          <li><a href="">Gioi thiệu</a></li>
+          <li><a href="">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main-container">
+      <div class="khoi k1">
+        "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet,
+        consectetur, adipisci velit..." "There is no one who loves pain itself,
+        who seeks after it and wants to have it, simply because it is pain..."
+      </div>
+      <div class="khoi k2">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris maximus
+        dolor id aliquet elementum. Maecenas semper nibh at mattis dignissim.
+        Vestibulum bibendum euismod tortor, in efficitur dolor consectetur ac.
+        Cras magna urna, pellentesque vel molestie et, feugiat ut diam. Cras
+        ornare ante libero, id fringilla lacus venenatis venenatis. Morbi
+        laoreet non ipsum sed consectetur. Pellentesque lorem velit, congue id
+        aliquam et, vulputate in nulla. Sed sagittis pulvinar diam, at sodales
+        lorem volutpat at. Mauris vitae sodales augue. Duis vel cursus massa. Ut
+        molestie diam ut leo fringilla eleifend. Etiam commodo varius viverra.
+        Donec mattis laoreet ex eu iaculis. Pellentesque facilisis ultricies
+        sapien, mollis convallis augue. Aenean quis mauris velit. Etiam
+        dignissim quam pulvinar felis vehicula, ac varius turpis finibus. Proin
+        ac dolor at velit interdum eleifend auctor vel urna. Quisque quis
+        malesuada tellus, eget dapibus mauris. In faucibus, velit non convallis
+        molestie, ante nulla venenatis metus, eu feugiat erat tortor eget orci.
+        Nulla facilisi. Etiam nec interdum augue. Etiam blandit, nunc eu laoreet
+        facilisis, dui urna vulputate ligula, et consequat sem leo sed tellus.
+        Suspendisse massa odio, dictum ut pellentesque ut, hendrerit non massa.
+        Donec bibendum risus eros, eu tempor ligula tempus vitae. Nam pretium
+        est et erat elementum maximus. Ut tempor condimentum justo, ut eleifend
+        augue facilisis vulputate. Sed consequat ex vel erat gravida gravida.
+        Proin sed aliquet libero. Interdum et malesuada fames ac ante ipsum
+        primis in faucibus. Praesent ac faucibus augue. Aliquam hendrerit erat
+        vitae nibh ullamcorper, in aliquam massa lobortis. Aenean vel interdum
+        nunc. Suspendisse nec augue vulputate ante luctus pulvinar sit amet
+        vehicula quam. Praesent scelerisque scelerisque lobortis. Duis luctus
+        condimentum dictum. Fusce feugiat feugiat lacus eu laoreet. Interdum et
+        malesuada fames ac ante ipsum primis in faucibus. Integer rutrum eros ut
+        odio iaculis fermentum. Maecenas vel tortor a leo rhoncus viverra.
+        Suspendisse in sagittis nisi, ut semper libero. Vestibulum ante ipsum
+        primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam
+        sed ultrices ante, ac porta quam. Sed tristique leo tempor tortor tempor
+        finibus. Morbi hendrerit malesuada massa nec vestibulum. Nullam urna
+        nibh, dignissim in odio porta, finibus iaculis tellus. In fringilla odio
+        sit amet lacinia ornare. Curabitur ornare ipsum ac lorem efficitur, at
+        efficitur sapien blandit. Duis pulvinar nisl id mi ultrices fringilla.
+        Pellentesque sollicitudin rhoncus nibh, quis laoreet tortor posuere sit
+        amet. Aliquam erat volutpat. In eleifend ornare ligula, nec pellentesque
+        neque sodales vel. Nunc id ornare lorem, vitae eleifend velit. Proin
+        convallis dolor enim, eget malesuada justo hendrerit quis. Curabitur vel
+        accumsan odio. Donec nec tortor sapien. Phasellus et arcu ligula. Donec
+        eu mollis augue. Cras at ultricies nisl. Mauris eget mi porttitor,
+        molestie nisi vitae, faucibus purus. Pellentesque vel mauris nulla. Sed
+        eleifend, leo semper pellentesque interdum, urna odio tristique erat, at
+        molestie nisl metus sed ante.
+      </div>
+      <div class="khoi k3">
+        <div>
+          <img
+            src="image/dai_viet_su_ki_da_hoac_63427f3306384792ae11c1fac63bb24d_compact.jpg"
+            alt=""
+            srcset=""
+          />
+        </div>
+      </div>
+    </main>
+    <footer>NGUYỄN VĂN VĨ- PH63869</footer>
+  </body>
+</html>

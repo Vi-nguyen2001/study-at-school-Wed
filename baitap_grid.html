@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>baitap-grid</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        display: grid;
+        padding: 10px;
+        background-color: aqua;
+        gap: 10px;
+
+        grid-template-areas:
+          "logo menu menu"
+          "banner banner banner"
+          "left  main right "
+      ;
+        overflow: hidden;
+      }
+
+      .menu a {
+        text-decoration: none;
+      }
+
+      
+      .banner img {
+        width: 100%;
+        height: auto;
+        
+      }
+
+      .logo {
+        padding: 20px;
+        grid-area: logo;
+        background-color: #660066;
+        color: white;
+      }
+      .menu {
+        padding: 20px;
+        grid-area: menu;
+        background-color: #888888;
+      }
+      .banner {
+        grid-area: banner;
+      }
+      .left {
+        padding: 20px;
+        grid-area: left;
+        background-color: #FF9966;
+      }
+      .main {
+        padding: 20px;
+        grid-area: main;
+        background-color: #FF0066;
+      }
+      .right {
+        padding: 20px;
+        grid-area: right;
+        background-color: #339966;
+      }
+     @media screen and (max-width: 860px) {
+    .container {   
+        grid-template-areas:
+            "logo menu menu menu"
+            "banner banner banner banner"
+            "left left main main"   
+            "right right right right" 
+            "footer footer footer footer";
+    }
+    @media screen and (max-width: 600px) {
+       
+        .container{
+            grid-template-areas: "logo"
+            "menu"
+            "banner"
+            "left"
+            "main"
+            "right";
+        }
+    }
+
+    .logo img {
+        max-width: 120px; /* Thu nhỏ logo lại cho vừa màn hình tablet */
+    }
+}
+
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="grid logo">1</div>
+      <div class="grid menu">
+        2
+      </div>
+      <div class="grid banner">
+        <img src="image/hdt_banner_img.png" alt="" />
+      </div>
+      <div class="grid left">
+        <p>icon search VI BỘ VÁN SÁCH ĐẠI VIỆT SỬ KÝ TOÀN THƯ VÀ VẤN ĐỀ PHÂN LOẠI
+        TẠI TRUNG TÂM LƯU TRỮ QUỐC GIA IV BỘ VÁN SÁCH ĐẠI VIỆT SỬ KÝ TOÀN THƯ VÀ
+        VẤN ĐỀ PHÂN LOẠI TẠI TRUNG TÂM LƯU TRỮ QUỐC GIA IV Cuộn xuống Ngày đăng:
+        11/03/2024 11:46 Đại Việt sử ký toàn thư là tập đại thành với nhiều bộ
+        sử biên niên ghi chép một cách có hệ thống về lịch sử Việt Nam, từ đời
+        Hồng Bàng cho đến năm 1675. Bộ quốc sử đã gắn liền tên tuổi nhiều nhà sử
+        học nổi tiếng như Lê Văn Hưu (thế kỷ XIII), Phan Phu Tiên, Ngô Sĩ Liên
+        (thế kỷ XV), Phạm Công Trứ, Lê Hy (thế kỷ XVII),… Hiện nay trong kho lưu
+        trữ mộc bản lớn nhất của Việt Nam còn lưu giữ được 668 tấm mộc bản tương
+        đương với 1.086 mặt khắc, đây là bộ ván khắc quý giá có một không hai mà
+        tiền nhân để lại cho hậu thế. Xin trân trọng giới thiệu đến Quý bạn đọc!
+        Bìa ván in sách Đại Việt sử ký toàn thư (Nguồn: TTLTQGIV) I. ĐẶT VẤN ĐỀ
+        Đại Việt sử ký toàn thư (Toàn thư) là một công trình sử học đồ sộ, là
+        tập đại thành với nhiều bộ sử biên niên ghi chép một cách có hệ thống về
+        lịch sử Việt Nam, từ đời Hồng Bàng trong truyền thuyết cho đến năm 1675.
+        Đại Việt sử ký toàn thư gắn liền với tên tuổi nhiều nhà sử học nổi tiếng
+        như Lê Văn Hưu (thế kỷ XIII), Phan Phu Tiên, Ngô Sĩ Liên (thế kỷ XV),
+        Phạm Công Trứ, Lê Hy (thế kỷ XVII),… Bộ sử có tên gọi đầu tiên là “Đại
+        Việt sử ký” gồm 30 quyển do Lê Văn Hưu biên soạn xong vào năm 1272; sau
+        đó được kế thừa, biên soạn bổ sung, chỉnh sửa, khắc in và ấn loát trải
+        qua nhiều triều đại với các tên gọi “Sử ký tục biên hoặc Đại Việt sử ký”
+        do Phan Phu Tiên bắt đầu soạn năm 1455; “Đại Việt sử ký toàn thư” do Ngô
+        Sĩ Liên bắt đầu soạn năm 1479; “Đại Việt thông giám thông khảo” do Vũ
+        Quỳnh soạn xong vào năm 1511; Việt giám thông khảo tổng luận do Lê Tung
+        soạn năm 1514; Đại Việt sử ký bản kỷ thực lục do nhóm Phạm Công Trứ soạn
+        xong năm 1665; Đại Việt sử ký toàn thư do nhóm Lê Hy soạn xong năm 1697.
+        Năm 1775, nhóm Ngô Thì Sỹ, Phạm Nguyễn Du, Ninh Tốn, Nguyễn Chất (Sá),
+        Nguyễn Hoãn, Lê Quý Đôn, Vũ Miên soạn Đại Việt sử ký toàn thư, viết nối
+        dài bộ sử đến năm 1740. Đến triều Nguyễn, Hậu quân tham mưu Nguyễn Bá
+        Khoa trên cơ sở các ván in năm 1697 bị thất lạc, ông đã cho tập hợp các
+        tiêu bản để phục chế lại bộ ván in này trong thời gian từ năm 1802 –
+        1827. Tuy nhiên, căn cứ theo các công trình nghiên cứu về bộ Đại Việt sử
+        ký toàn thư, các bản in đã xuất bản từ trước đến nay; các nhà nghiên
+        cứu, nhà sử học đều cho rằng ở nước ta hiện nay có hai bản in, 1 bản in
+        dưới thời Nguyễn mà chúng ta thường dùng, 1 bản in do Giáo sư Phan Huy
+        Lê, sau chuyến công tác tại Pháp về đã phát hiện ra bản in xưa nhất của
+        bộ Đại Việt sử ký toàn thư (bản Nội các quan bản). Đó là bản in theo ván
+        khắc năm Chính Hòa thứ 18 (1697) được lưu giữ tại Thư viện Hội Á châu ở
+        Paris([1]). Trong đó, bản in bộ Đại Việt sử ký toàn thư khắc cuối triều
+        Lê (1697), do Lê Hy và Nguyễn Quý Đức viết lời tựa, dòng cuối lời tựa có
+        ghi “Thợ khắc ván in các làng Hồng Lục và Liễu Chàng vâng chỉ san khắc”.
+        Sách gồm 24 quyển được khắc ván in và ban bố trong thiên hạ vào năm
+        1697. Lời tựa Đại Việt sử ký tục biên tự ghi thợ khắc ván in các làng
+        Hồng Lục và Liễu Chàng vâng chỉ san khắc Hiện nay trong kho lưu trữ mộc
+        bản lớn nhất của Việt Nam tại Trung tâm Lưu trữ quốc gia IV – Đà Lạt còn
+        lưu giữ được 668 tấm mộc bản tương đương với 1.086 mặt khắc; đây là số
+        ván in của bộ “Đại Việt sử ký toàn thư” còn bảo tồn được đến ngày nay.
+        Có thể đánh giá bộ ván in quốc sử Mộc bản Đại Việt sử ký toàn thư mà
+        Trung tâm Lưu trữ quốc gia IV đang quản lý, bảo quản là di sản quý giá
+        có một không hai mà tiền nhân để lại cho hậu thế.</p>
+      </div>
+      <div class="grid main">
+        <p>icon search VI BỘ VÁN SÁCH ĐẠI VIỆT SỬ KÝ TOÀN THƯ VÀ VẤN ĐỀ PHÂN LOẠI
+        TẠI TRUNG TÂM LƯU TRỮ QUỐC GIA IV BỘ VÁN SÁCH ĐẠI VIỆT SỬ KÝ TOÀN THƯ VÀ
+        VẤN ĐỀ PHÂN LOẠI TẠI TRUNG TÂM LƯU TRỮ QUỐC GIA IV Cuộn xuống Ngày đăng:
+        11/03/2024 11:46 Đại Việt sử ký toàn thư là tập đại thành với nhiều bộ
+        sử biên niên ghi chép một cách có hệ thống về lịch sử Việt Nam, từ đời
+        Hồng Bàng cho đến năm 1675. Bộ quốc sử đã gắn liền tên tuổi nhiều nhà sử
+        học nổi tiếng như Lê Văn Hưu (thế kỷ XIII), Phan Phu Tiên, Ngô Sĩ Liên
+        (thế kỷ XV), Phạm Công Trứ, Lê Hy (thế kỷ XVII),… Hiện nay trong kho lưu
+        trữ mộc bản lớn nhất của Việt Nam còn lưu giữ được 668 tấm mộc bản tương
+        đương với 1.086 mặt khắc, đây là bộ ván khắc quý giá có một không hai mà
+        tiền nhân để lại cho hậu thế. Xin trân trọng giới thiệu đến Quý bạn đọc!
+        Bìa ván in sách Đại Việt sử ký toàn thư (Nguồn: TTLTQGIV) I. ĐẶT VẤN ĐỀ
+        Đại Việt sử ký toàn thư (Toàn thư) là một công trình sử học đồ sộ, là
+        tập đại thành với nhiều bộ sử biên niên ghi chép một cách có hệ thống về
+        lịch sử Việt Nam, từ đời Hồng Bàng trong truyền thuyết cho đến năm 1675.
+        Đại Việt sử ký toàn thư gắn liền với tên tuổi nhiều nhà sử học nổi tiếng
+        như Lê Văn Hưu (thế kỷ XIII), Phan Phu Tiên, Ngô Sĩ Liên (thế kỷ XV),
+        Phạm Công Trứ, Lê Hy (thế kỷ XVII),… Bộ sử có tên gọi đầu tiên là “Đại
+        Việt sử ký” gồm 30 quyển do Lê Văn Hưu biên soạn xong vào năm 1272; sau
+        đó được kế thừa, biên soạn bổ sung, chỉnh sửa, khắc in và ấn loát trải
+        qua nhiều triều đại với các tên gọi “Sử ký tục biên hoặc Đại Việt sử ký”
+        do Phan Phu Tiên bắt đầu soạn năm 1455; “Đại Việt sử ký toàn thư” do Ngô
+        Sĩ Liên bắt đầu soạn năm 1479; “Đại Việt thông giám thông khảo” do Vũ
+        Quỳnh soạn xong vào năm 1511; Việt giám thông khảo tổng luận do Lê Tung
+        soạn năm 1514; Đại Việt sử ký bản kỷ thực lục do nhóm Phạm Công Trứ soạn
+        xong năm 1665; Đại Việt sử ký toàn thư do nhóm Lê Hy soạn xong năm 1697.
+        Năm 1775, nhóm Ngô Thì Sỹ, Phạm Nguyễn Du, Ninh Tốn, Nguyễn Chất (Sá),
+        Nguyễn Hoãn, Lê Quý Đôn, Vũ Miên soạn Đại Việt sử ký toàn thư, viết nối
+        dài bộ sử đến năm 1740. Đến triều Nguyễn, Hậu quân tham mưu Nguyễn Bá
+        Khoa trên cơ sở các ván in năm 1697 bị thất lạc, ông đã cho tập hợp các
+        tiêu bản để phục chế lại bộ ván in này trong thời gian từ năm 1802 –
+        1827. Tuy nhiên, căn cứ theo các công trình nghiên cứu về bộ Đại Việt sử
+        ký toàn thư, các bản in đã xuất bản từ trước đến nay; các nhà nghiên
+        cứu, nhà sử học đều cho rằng ở nước ta hiện nay có hai bản in, 1 bản in
+        dưới thời Nguyễn mà chúng ta thường dùng, 1 bản in do Giáo sư Phan Huy
+        Lê, sau chuyến công tác tại Pháp về đã phát hiện ra bản in xưa nhất của
+        bộ Đại Việt sử ký toàn thư (bản Nội các quan bản). Đó là bản in theo ván
+        khắc năm Chính Hòa thứ 18 (1697) được lưu giữ tại Thư viện Hội Á châu ở
+        Paris([1]). Trong đó, bản in bộ Đại Việt sử ký toàn thư khắc cuối triều
+        Lê (1697), do Lê Hy và Nguyễn Quý Đức viết lời tựa, dòng cuối lời tựa có
+        ghi “Thợ khắc ván in các làng Hồng Lục và Liễu Chàng vâng chỉ san khắc”.
+        Sách gồm 24 quyển được khắc ván in và ban bố trong thiên hạ vào năm
+        1697. Lời tựa Đại Việt sử ký tục biên tự ghi thợ khắc ván in các làng
+        Hồng Lục và Liễu Chàng vâng chỉ san khắc Hiện nay trong kho lưu trữ mộc
+        bản lớn nhất của Việt Nam tại Trung tâm Lưu trữ quốc gia IV – Đà Lạt còn
+        lưu giữ được 668 tấm mộc bản tương đương với 1.086 mặt khắc; đây là số
+        ván in của bộ “Đại Việt sử ký toàn thư” còn bảo tồn được đến ngày nay.
+        Có thể đánh giá bộ ván in quốc sử Mộc bản Đại Việt sử ký toàn thư mà
+        Trung tâm Lưu trữ quốc gia IV đang quản lý, bảo quản là di sản quý giá
+        có một không hai mà tiền nhân để lại cho hậu thế.</p>
+      </div>
+      <div class="grid right">
+        <p>icon search VI BỘ VÁN SÁCH ĐẠI VIỆT SỬ KÝ TOÀN THƯ VÀ VẤN ĐỀ PHÂN LOẠI
+        TẠI TRUNG TÂM LƯU TRỮ QUỐC GIA IV BỘ VÁN SÁCH ĐẠI VIỆT SỬ KÝ TOÀN THƯ VÀ
+        VẤN ĐỀ PHÂN LOẠI TẠI TRUNG TÂM LƯU TRỮ QUỐC GIA IV Cuộn xuống Ngày đăng:
+        11/03/2024 11:46 Đại Việt sử ký toàn thư là tập đại thành với nhiều bộ
+        sử biên niên ghi chép một cách có hệ thống về lịch sử Việt Nam, từ đời
+        Hồng Bàng cho đến năm 1675. Bộ quốc sử đã gắn liền tên tuổi nhiều nhà sử
+        học nổi tiếng như Lê Văn Hưu (thế kỷ XIII), Phan Phu Tiên, Ngô Sĩ Liên
+        (thế kỷ XV), Phạm Công Trứ, Lê Hy (thế kỷ XVII),… Hiện nay trong kho lưu
+        trữ mộc bản lớn nhất của Việt Nam còn lưu giữ được 668 tấm mộc bản tương
+        đương với 1.086 mặt khắc, đây là bộ ván khắc quý giá có một không hai mà
+        tiền nhân để lại cho hậu thế. Xin trân trọng giới thiệu đến Quý bạn đọc!
+        Bìa ván in sách Đại Việt sử ký toàn thư (Nguồn: TTLTQGIV) I. ĐẶT VẤN ĐỀ
+        Đại Việt sử ký toàn thư (Toàn thư) là một công trình sử học đồ sộ, là
+        tập đại thành với nhiều bộ sử biên niên ghi chép một cách có hệ thống về
+        lịch sử Việt Nam, từ đời Hồng Bàng trong truyền thuyết cho đến năm 1675.
+        Đại Việt sử ký toàn thư gắn liền với tên tuổi nhiều nhà sử học nổi tiếng
+        như Lê Văn Hưu (thế kỷ XIII), Phan Phu Tiên, Ngô Sĩ Liên (thế kỷ XV),
+        Phạm Công Trứ, Lê Hy (thế kỷ XVII),… Bộ sử có tên gọi đầu tiên là “Đại
+        Việt sử ký” gồm 30 quyển do Lê Văn Hưu biên soạn xong vào năm 1272; sau
+        đó được kế thừa, biên soạn bổ sung, chỉnh sửa, khắc in và ấn loát trải
+        qua nhiều triều đại với các tên gọi “Sử ký tục biên hoặc Đại Việt sử ký”
+        do Phan Phu Tiên bắt đầu soạn năm 1455; “Đại Việt sử ký toàn thư” do Ngô
+        Sĩ Liên bắt đầu soạn năm 1479; “Đại Việt thông giám thông khảo” do Vũ
+        Quỳnh soạn xong vào năm 1511; Việt giám thông khảo tổng luận do Lê Tung
+        soạn năm 1514; Đại Việt sử ký bản kỷ thực lục do nhóm Phạm Công Trứ soạn
+        xong năm 1665; Đại Việt sử ký toàn thư do nhóm Lê Hy soạn xong năm 1697.
+        Năm 1775, nhóm Ngô Thì Sỹ, Phạm Nguyễn Du, Ninh Tốn, Nguyễn Chất (Sá),
+        Nguyễn Hoãn, Lê Quý Đôn, Vũ Miên soạn Đại Việt sử ký toàn thư, viết nối
+        dài bộ sử đến năm 1740. Đến triều Nguyễn, Hậu quân tham mưu Nguyễn Bá
+        Khoa trên cơ sở các ván in năm 1697 bị thất lạc, ông đã cho tập hợp các
+        tiêu bản để phục chế lại bộ ván in này trong thời gian từ năm 1802 –
+        1827. Tuy nhiên, căn cứ theo các công trình nghiên cứu về bộ Đại Việt sử
+        ký toàn thư, các bản in đã xuất bản từ trước đến nay; các nhà nghiên
+        cứu, nhà sử học đều cho rằng ở nước ta hiện nay có hai bản in, 1 bản in
+        dưới thời Nguyễn mà chúng ta thường dùng, 1 bản in do Giáo sư Phan Huy
+        Lê, sau chuyến công tác tại Pháp về đã phát hiện ra bản in xưa nhất của
+        bộ Đại Việt sử ký toàn thư (bản Nội các quan bản). Đó là bản in theo ván
+        khắc năm Chính Hòa thứ 18 (1697) được lưu giữ tại Thư viện Hội Á châu ở
+        Paris([1]). Trong đó, bản in bộ Đại Việt sử ký toàn thư khắc cuối triều
+        Lê (1697), do Lê Hy và Nguyễn Quý Đức viết lời tựa, dòng cuối lời tựa có
+        ghi “Thợ khắc ván in các làng Hồng Lục và Liễu Chàng vâng chỉ san khắc”.
+        Sách gồm 24 quyển được khắc ván in và ban bố trong thiên hạ vào năm
+        1697. Lời tựa Đại Việt sử ký tục biên tự ghi thợ khắc ván in các làng
+        Hồng Lục và Liễu Chàng vâng chỉ san khắc Hiện nay trong kho lưu trữ mộc
+        bản lớn nhất của Việt Nam tại Trung tâm Lưu trữ quốc gia IV – Đà Lạt còn
+        lưu giữ được 668 tấm mộc bản tương đương với 1.086 mặt khắc; đây là số
+        ván in của bộ “Đại Việt sử ký toàn thư” còn bảo tồn được đến ngày nay.
+        Có thể đánh giá bộ ván in quốc sử Mộc bản Đại Việt sử ký toàn thư mà
+        Trung tâm Lưu trữ quốc gia IV đang quản lý, bảo quản là di sản quý giá
+        có một không hai mà tiền nhân để lại cho hậu thế.</p>
+      </div>
+      
+    </div>
+  </body>
+</html>

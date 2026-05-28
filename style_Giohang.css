@@ -1,0 +1,76 @@
+    body {
+        background: #f6d88c;
+        font-family: Arial, sans-serif;
+    }
+
+    .navbar-custom {
+        background: #fff;
+    }
+
+    .logo-text {
+        color: #f29235;
+        font-weight: 800;
+    }
+
+    .cart-card {
+        border-radius: 12px;
+        background: #f1f1f1;
+    }
+
+    .price {
+        color: #ff6a00;
+        font-weight: bold;
+        font-size: 20px;
+    }
+
+    .summary-card {
+        border-radius: 12px;
+        background: #f1f1f1;
+    }
+
+    .btn-orange {
+        background: #f29235;
+        color: #fff;
+        font-weight: bold;
+        border-radius: 10px;
+    }
+
+    .footer {
+        background: #6b3b12;
+        color: #fff;
+    }
+
+    .cart-card h5 {
+        margin-top: 12px;
+    }
+    .logo-text {
+    font-weight: 700;
+    color: #ff6b00;
+}
+
+.btn-orange {
+    background: #ff8a1e;
+    color: white;
+    border-radius: 12px;
+    border: none;
+}
+
+.cart-btn {
+    background: #ff8a1e;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Xóa viền đen khi nhấn vào nút menu mobile */
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+footer img {
+    width: 45px;
+    filter: brightness(0) invert(1);
+}

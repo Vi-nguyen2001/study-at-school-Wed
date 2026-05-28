@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #tieude { color: blue; background-color: yellow;
+            padding: 10px; border: 2px solid black;
+        }
+        .highlight { background-color: lightgreen !important; /* tăng ưu tiên */  }
+    </style>
+</head>
+<body>
+    <h1 id="tieude">Hello jQuery!</h1>
+    <button id="myButton">Click Me</button>
+
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#myButton").click(function(){
+                // alert("Button was clicked!");
+                // $("#tieude").css("color", "red");
+                // $("#tieude").toggle(500); // ẩn hiện tiêu đề trong 500ms khi bấm nút
+                // $("#tieude").toggleClass("highlight"); //đổi class css khi bấm nút
+
+                let txt = $("#tieude").text();
+                // alert("Tiêu đề hiện tại là: " + txt);
+                console.log("Tiêu đề hiện tại là: " + txt); // bấm F12 để mở console trên trình duyệt web
+            
+                let htmlContent = $("#tieude").html();
+                console.log("Nội dung HTML hiện tại là: " + htmlContent);
+                // gán nội dung
+                $("#tieude").html("<u>Nội dung mới với thẻ gạch chân</u>");
+            });
+        });
+    </script>
+</body>
+</html>

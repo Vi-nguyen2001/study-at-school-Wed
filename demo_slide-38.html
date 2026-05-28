@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            width: 80%;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0 auto;
+        }
+        .header{
+            text-align: center;
+            padding: 20px;
+        }
+        .header h1{
+            font-size: 5vw;
+        }
+        .row{
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 4px;
+        }
+        .column{
+            flex-basis: 25%;
+            max-width: 25%;
+            padding: 0 4px;
+        }
+        .column img{
+            margin-top: 8px;
+            vertical-align: middle;
+        }
+        @media screen and (max-width: 800px) {
+            .column{
+                flex-basis: 50%;
+               max-width: 50%;
+            } 
+        }
+        @media screen and (max-width: 600px) {
+           .column{
+            flex-basis: 100%;
+            max-width: 100%;
+           }
+
+        }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Responsive Image Using Flexbox</h1>
+      <p>Resize the browser window to see the responsive effect.</p>
+    </div>
+
+    <div class="row">
+        <div class="column">
+            <img src="image/images (2).jpg" style="width: 100%;">
+            <img src="image/images (1).jpg" style="width: 100%;">
+            <img src="image/images (3).jpg" style="width: 100%;">
+            <img src="image/images (1).jpg" style="width: 100%;">
+            <img src="image/images (4).jpg" style="width: 100%;">
+        </div>
+
+        <div class="column">
+            <img src="image/images (2).jpg" style="width: 100%;">
+            <img src="image/images (1).jpg" style="width: 100%;">
+            <img src="image/images (3).jpg" style="width: 100%;">
+            <img src="image/images (5).jpg" style="width: 100%;">
+            <img src="image/images (6).jpg" style="width: 100%;">
+        </div>
+
+        <div class="column">
+            <img src="image/images (8).jpg" style="width: 100%;">
+            <img src="image/images (10).jpg" style="width: 100%;">
+            <img src="image/images (9).jpg" style="width: 100%;">
+            <img src="image/images (7).jpg" style="width: 100%;">
+            <img src="image/images (2).jpg" style="width: 100%;">
+        </div>
+
+        <div class="column">
+            <img src="image/images (4).jpg" style="width: 100%;">
+            <img src="image/images (7).jpg" style="width: 100%;">
+            <img src="image/images (5).jpg" style="width: 100%;">
+            <img src="image/images (9).jpg" style="width: 100%;">
+            <img src="image/images (10).jpg" style="width: 100%;">
+        </div>
+    </div>
+  </body>
+</html>
